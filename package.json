@@ -1,0 +1,23 @@
+{
+  "name": "openai-compatible-cache-layer",
+  "version": "0.1.0",
+  "description": "Compatibility-first cache proxy and semantic cache for OpenAI-compatible chat completions APIs.",
+  "main": "src/chat-cache-proxy.js",
+  "scripts": {
+    "start:proxy": "node src/chat-cache-proxy.js",
+    "check": "node --check src/chat-cache-proxy.js"
+  },
+  "keywords": [
+    "openai",
+    "cache",
+    "semantic-cache",
+    "ollama",
+    "bge-m3",
+    "proxy",
+    "new-api"
+  ],
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  }
+}
